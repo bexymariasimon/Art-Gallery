@@ -1,0 +1,395 @@
+</html><!DOCTYPE html>
+head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Art Gallery</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8f8f8;
+}
+
+/* Navbar */
+
+.navbar{
+background:rgba(0,0,0,.65);
+backdrop-filter:blur(8px);
+}
+
+.navbar-brand{
+font-size:28px;
+font-weight:bold;
+color:#ffc107 !important;
+}
+
+.nav-link{
+color:white !important;
+font-size:17px;
+margin-left:15px;
+transition:.3s;
+}
+
+.nav-link:hover{
+color:#ffc107 !important;
+}
+
+/* Hero Section */
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+url("https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:65px;
+font-weight:bold;
+}
+
+.hero p{
+font-size:22px;
+margin:20px 0;
+}
+
+.hero .btn{
+padding:12px 35px;
+font-size:18px;
+margin:10px;
+border-radius:30px;
+}
+
+/* Section Title */
+
+.title{
+text-align:center;
+font-size:40px;
+font-weight:bold;
+margin:70px 0 40px;
+color:#333;
+}
+
+/* Cards */
+
+.card{
+border:none;
+border-radius:20px;
+overflow:hidden;
+transition:.4s;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+height:300px;
+object-fit:cover;
+transition:.5s;
+}
+
+.card:hover img{
+transform:scale(1.08);
+}
+
+.card-body{
+text-align:center;
+}
+
+.btn-art{
+background:#ffc107;
+border:none;
+padding:10px 25px;
+border-radius:30px;
+}
+
+.btn-art:hover{
+background:#ff9800;
+}
+
+/* Categories */
+
+.category{
+padding:30px;
+background:white;
+border-radius:20px;
+text-align:center;
+transition:.4s;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.category:hover{
+background:#ffc107;
+color:white;
+transform:translateY(-8px);
+}
+
+.category i{
+font-size:45px;
+margin-bottom:15px;
+}
+
+/* Footer */
+
+footer{
+margin-top:70px;
+background:#222;
+color:white;
+padding:25px;
+text-align:center;
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg fixed-top">
+
+<div class="container">
+
+<a class="navbar-brand" href="home.html">
+<i class="bi bi-palette-fill"></i>
+Art Gallery
+</a>
+
+<button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+
+<li class="nav-item"><a class="nav-link" href="art.html">Gallery</a></li>
+
+<li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+
+<li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+
+<li class="nav-item">
+<a class="btn btn-warning ms-3" href="signup.html">Sign Up</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div>
+
+<h1>Discover Timeless Art</h1>
+
+<p>Explore masterpieces created by legendary artists from around the world.</p>
+
+<a href="art.html" class="btn btn-warning">
+Explore Gallery
+</a>
+
+<a href="signup.html" class="btn btn-outline-light">
+Join Now
+</a>
+
+</div>
+
+</section>
+
+<!-- Featured Art -->
+
+<div class="container">
+
+<h2 class="title">Featured Paintings</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Mona_Lisa.jpg">
+
+<div class="card-body">
+
+<h4>Mona Lisa</h4>
+
+<p>Leonardo da Vinci</p>
+
+<a href="monalisa.html" class="btn btn-art">
+View Details
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ea/The_Starry_Night.jpg">
+
+<div class="card-body">
+
+<h4>Starry Night</h4>
+
+<p>Vincent van Gogh</p>
+
+<a href="starrynight.html" class="btn btn-art">
+View Details
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://upload.wikimedia.org/wikipedia/en/f/f4/The_Scream.jpg">
+
+<div class="card-body">
+
+<h4>The Scream</h4>
+
+<p>Edvard Munch</p>
+
+<a href="scream.html" class="btn btn-art">
+View Details
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Categories -->
+
+<div class="container">
+
+<h2 class="title">Art Categories</h2>
+
+<div class="row g-4">
+
+<div class="col-md-3">
+
+<div class="category">
+
+<i class="bi bi-brush-fill"></i>
+
+<h4>Renaissance</h4>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="category">
+
+<i class="bi bi-palette2"></i>
+
+<h4>Impressionism</h4>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="category">
+
+<i class="bi bi-image-fill"></i>
+
+<h4>Modern Art</h4>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="category">
+
+<i class="bi bi-stars"></i>
+
+<h4>Abstract Art</h4>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Footer -->
+
+<footer>
+
+<h4>Art Gallery</h4>
+
+<p>Celebrating Creativity • Preserving History • Inspiring Generations</p>
+
+<p>
+<i class="bi bi-facebook"></i>
+<i class="bi bi-instagram ms-3"></i>
+<i class="bi bi-twitter-x ms-3"></i>
+<i class="bi bi-youtube ms-3"></i>
+</p>
+
+<p>© 2026 Art Gallery. All Rights Reserved.</p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<
